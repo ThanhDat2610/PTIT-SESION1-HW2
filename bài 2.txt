@@ -1,0 +1,9 @@
+- 1 byte = 8 bit
+- Chúng ta có 8 bit = 1 byte => 1024 / 8 = 128 byte
+- 8 bit có thể tạo ra 2⁸ = 256 tổ hợp khác nhau (từ        00000000 đến 11111111)
+
+-Theo e tìm hiểu 256 tổ hợp là đủ để biểu diễn:
++ Các ký tự chữ cái
++ Các con số 
++ Ký tự đặc biệt
++ Các mã điều khiển
